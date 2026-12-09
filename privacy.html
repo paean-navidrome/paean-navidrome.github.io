@@ -177,7 +177,7 @@
       <h1>Paean Privacy Policy</h1>
     </div>
   </header>
-  <p class="date">Last updated: November 23, 2026</p>
+  <p class="date">Last updated: December 9, 2026</p>
 
   <div class="card">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.4 7 10 4-1.6 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
@@ -191,8 +191,11 @@
     <ul>
       <li>Your server's address and your user name.</li>
       <li>A sign-in token that Paean creates from your password and a random salt, as the Subsonic
-        protocol requires. Paean never stores your password itself.</li>
-      <li>Your settings, such as your theme, Home layout and equalizer profiles.</li>
+        protocol requires.</li>
+      <li>Your password, in your device's Keychain, which Apple encrypts. Paean uses it only to
+        sign in to your own Navidrome server for things the Subsonic protocol can't do, such as
+        giving a playlist its own picture. Signing out removes it.</li>
+      <li>Your settings, such as your Home layout and equalizer profiles.</li>
       <li>Music you download, a cache of recently played songs and cover art, and the last song
         you played, so the app reopens where you left off.</li>
     </ul>
@@ -203,7 +206,9 @@
   <section>
     <h2>Removing your data</h2>
     <ul>
-      <li><strong>iPhone:</strong> Deleting the app removes all of this data, including your
+      <li><strong>Your password:</strong> Sign out in Paean's Settings first. That removes your
+        password from the Keychain, which keeps it even after the app is deleted.</li>
+      <li><strong>iPhone:</strong> Deleting the app removes the rest of this data, including your
         downloads and settings.</li>
       <li><strong>Mac:</strong> macOS keeps an app's data after you delete the app. To remove it,
         delete the Paean folder in <code>~/Library/Containers</code>.</li>
@@ -215,15 +220,17 @@
     <ul>
       <li><strong>Your music server</strong> (Navidrome or another Subsonic-compatible server).
         Paean uses it to browse, stream and download your music. It also saves your likes,
-        playlists, play history and play queue there. Your server's own policies apply to that
+        playlists, playlist pictures you choose, radio stations, play history and play queue
+        there. Your server's own policies apply to that
         data.</li>
       <li><strong>Radio Browser</strong> (<a href="https://www.radio-browser.info/">radio-browser.info</a>),
         a free public directory of radio stations, but only when you use Radio. Paean sends it a
         station's name or address to look up that station's details and logo. The radio streams
         themselves play directly from each station.</li>
       <li><strong>Your other devices running Paean</strong>, if you use them together (for
-        example, playing music on your Mac from your iPhone). This traffic stays on your local
-        network, and your device asks for Local Network permission first.</li>
+        example, playing music on your Mac from your iPhone). Paean links only devices signed in
+        to the same server with the same user name. This traffic stays on your local network, and
+        your device asks for Local Network permission first.</li>
     </ul>
     <p class="muted">Artist photos, artist info and lyrics come from your own server.</p>
   </section>

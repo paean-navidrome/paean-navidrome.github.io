@@ -180,13 +180,14 @@
       <h1>Paean Privacy Policy</h1>
     </div>
   </header>
-  <p class="date">Last updated: December 13, 2026</p>
+  <p class="date">Last updated: December 22, 2026</p>
 
   <div class="card">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.4 7 10 4-1.6 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-    <p><strong>Paean doesn't collect any data.</strong> There is no account, no analytics, no ads
-      and no tracking. The app connects to the music server you choose, and otherwise only to the
-      public sources listed below, and everything it saves stays on your device.</p>
+    <p><strong>Paean doesn't collect any data.</strong> There is no Paean account, no analytics, no ads
+      and no tracking, and Paean sends nothing to us. The app connects to the music server you
+      choose, and otherwise only to the sources listed below. What it saves is kept on your device
+      or on your own server.</p>
   </div>
 
   <section>
@@ -194,16 +195,31 @@
     <ul>
       <li>Your server's address and your user name.</li>
       <li>A sign-in token that Paean creates from your password and a random salt, as the Subsonic
-        protocol requires.</li>
+        protocol requires. It goes to your server with each request.</li>
       <li>Your password, in your device's Keychain, which Apple encrypts. Paean uses it only to
         sign in to your own Navidrome server for things the Subsonic protocol can't do, such as
         giving a playlist its own picture. Signing out removes it.</li>
-      <li>Your settings, such as your Home layout and equalizer profiles.</li>
-      <li>Music you download, a cache of recently played songs and cover art, and the last song
-        you played, so the app reopens where you left off.</li>
+      <li>Your settings, such as your Home layout, your equalizer profiles and the name Home greets
+        you by, if you've set one.</li>
+      <li>Music you download, with its covers and lyrics.</li>
+      <li>Copies that make Paean quicker: up to about 2 GB of songs, plus covers, lyrics, and album
+        and artist pages, including some it fetches before you open them.</li>
+      <li>Lists from your server, such as your albums, artists, playlists and liked songs.</li>
+      <li>The queue and song you last played, the albums you played recently, your recent searches,
+        and any plays your server hasn't received yet.</li>
+      <li>Your radio stations, and a temporary recording of the station you're playing so you can go
+        back in it.</li>
+      <li>Artist summaries from Wikipedia.</li>
+      <li>On a Mac, up to six songs prepared for playing on a TV.</li>
     </ul>
-    <p>Paean doesn't send any of this to us or to any third party. It only sends your sign-in
-      details to your own server, so the server can verify you.</p>
+    <p>Paean sends your sign-in details only to your own server, so the server can verify you.
+      Everything else it shares is described under "Who Paean connects to".</p>
+    <p>If your server doesn't use <code>https</code>, your sign-in details travel to it without
+      encryption. From version 1.0.5 on iPhone and 1.0.4 on Mac, Paean tries <code>https</code>
+      first if you leave it off the address, and asks you before signing in without it outside your
+      home network.</p>
+    <p>A backup of your iPhone includes Paean's sign-in details, settings and lists, but not your
+      downloaded music. A backup of your Mac can include everything Paean keeps.</p>
   </section>
 
   <section>
@@ -211,6 +227,11 @@
     <ul>
       <li><strong>Your password:</strong> Sign out in Paean's Settings first. That removes your
         password from the Keychain, which keeps it even after the app is deleted.</li>
+      <li><strong>The rest of your account:</strong> From version 1.0.5 on iPhone and 1.0.4 on Mac,
+        signing out also removes the lists, pages, songs, lyrics and Wikipedia summaries Paean kept,
+        the last queue and your recent searches. Your downloads with their lyrics, your radio
+        stations, your settings, the list of albums you played recently and any songs prepared for a
+        TV stay until you delete the app's data.</li>
       <li><strong>iPhone:</strong> Deleting the app removes the rest of this data, including your
         downloads and settings.</li>
       <li><strong>Mac:</strong> macOS keeps an app's data after you delete the app. To remove it,
@@ -223,22 +244,32 @@
     <ul>
       <li><strong>Your music server</strong> (Navidrome or another Subsonic-compatible server).
         Paean uses it to browse, stream and download your music. It also saves your likes,
-        playlists, playlist pictures you choose, radio stations, play history and play queue
-        there. Your server's own policies apply to that
+        playlists, playlist pictures you choose, radio stations, what you're playing, play history
+        and play queue there. Your server's own policies apply to that
         data.</li>
       <li><strong>Radio Browser</strong> (<a href="https://www.radio-browser.info/">radio-browser.info</a>),
-        a free public directory of radio stations, but only when you use Radio. Paean sends it a
-        station's name or address to look up that station's details and logo. The radio streams
-        themselves play directly from each station.</li>
+        a free public directory of radio stations, but only if you have radio stations in Paean. Paean
+        sends it each station's name and stream link, usually once, to look up its details and
+        logo.</li>
+      <li><strong>Your radio stations.</strong> A station plays directly from its broadcaster. Its
+        logo loads from the web address Radio Browser lists for it, which is often the station's own
+        website.</li>
       <li><strong>Wikipedia</strong> (<a href="https://www.wikipedia.org/">wikipedia.org</a>), but
         only when your server has no write-up for an artist. Paean sends it the artist's name to
-        find their article, and shows its opening summary, marked “From Wikipedia”. What it finds
-        is kept on your device for a month, so each artist is looked up rarely.</li>
+        find their article, and shows its opening summary, marked “From Wikipedia”. This can be an
+        artist whose page you haven't opened, because Paean gets some pages ready in advance, such as
+        for the song playing or an album you open. What it finds is kept on your device. If the artist
+        comes up again after a month, Paean checks for a newer version.</li>
       <li><strong>Your other devices running Paean</strong>, if you use them together (for
         example, playing music on your Mac from your iPhone). Paean links only devices signed in
-        to the same server with the same user name. This traffic stays on your local network, and
-        your device asks for Local Network permission first.</li>
+        to the same server with the same user name. To find each other, they announce a random ID, whether they're an
+        iPhone or a Mac, and a code made from your server's address and user name, which other devices
+        on your network can see. Once linked, they share things like their names, the queue and what's
+        playing. This traffic stays on your local network and isn't encrypted. Your device asks for
+        Local Network permission first.</li>
     </ul>
+    <p>Radio Browser, the stations and Wikipedia see your device's IP address, as any website does.
+      Paean doesn't send them your name, your sign-in details or your server's address.</p>
     <p class="muted">Artist photos, artist info and lyrics come from your own server, except an
       artist's summary from Wikipedia when your server has none.</p>
   </section>

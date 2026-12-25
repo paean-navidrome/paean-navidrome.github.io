@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="favicon.png?v=2" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <style>
   /* One font, a few sizes, one spacing rhythm (multiples of 4). Dark like the app; a light look,
      tuned rather than inverted, for devices set to light. Gold is for links and the key line. */
@@ -168,13 +168,13 @@
 <body>
 <div class="bar">
   <div class="bar-in">
-    <span class="bar-name"><img src="icon.png" alt="">Support</span>
+    <span class="bar-name"><img src="icon.png?v=2" alt="">Support</span>
     <a class="bar-link" href="privacy.html">Privacy Policy</a>
   </div>
 </div>
 <main>
   <header class="top">
-    <img src="icon.png" alt="Paean app icon">
+    <img src="icon.png?v=2" alt="Paean app icon">
     <div>
       <p class="eyebrow">Paean for Navidrome</p>
       <h1>Paean Support</h1>
@@ -210,10 +210,10 @@
 
   <section>
     <h2>Getting started</h2>
-    <p>Open Paean and enter your server address, user name and password. The address must start
-      with <code>http://</code> or <code>https://</code> and include the port number if your server
-      uses one. For example: <code>https://music.example.com</code> or
-      <code>http://192.168.1.20:4533</code>.</p>
+    <p>Open Paean and enter your server address, user name and password. Include the port number if
+      your server uses one. For example: <code>music.example.com</code> or
+      <code>192.168.1.20:4533</code>. If you leave off <code>http://</code> or
+      <code>https://</code>, Paean tries <code>https</code> first.</p>
   </section>
 
   <section>
@@ -221,8 +221,7 @@
 
     <h3>Paean can't reach my server</h3>
     <ul>
-      <li>Check that the address is correct, including <code>http://</code> or
-        <code>https://</code> and the port number.</li>
+      <li>Check that the address is correct, including the port number.</li>
       <li>Open the same address in a web browser on the device where Paean is installed. If
         Navidrome doesn't load there, that device can't reach your server from its current
         network.</li>
@@ -241,8 +240,11 @@
 
     <h3>Listening offline</h3>
     <p>Download albums or playlists to play them without a connection. When Paean can't reach your
-      server, it shows only your downloaded music. On iPhone, you can also turn on
-      <strong>Go offline</strong> in Settings, for example on a flight or to save data.</p>
+      server, it shows only your downloaded music. You can also choose <strong>Go offline</strong>
+      yourself, for example on a flight or to save data. On iPhone it's the
+      airplane at the top of Home, and on Mac it's in the sidebar.</p>
+    <p>A downloaded playlist keeps up with the one on your server, except on cellular, a personal
+      hotspot or Low Data Mode.</p>
 
     <h3>Equalizer</h3>
     <p>Paean keeps a separate equalizer profile for each pair of headphones, so your speakers
@@ -261,16 +263,26 @@
       Paean asks. If you declined,
       turn it on later:</p>
     <ul>
-      <li><strong>iPhone:</strong> Settings, then Paean, then Local Network</li>
+      <li><strong>iPhone:</strong> Settings, then Privacy &amp; Security, then Local Network</li>
       <li><strong>Mac:</strong> System Settings, then Privacy &amp; Security, then Local Network</li>
     </ul>
 
     <h3>Giving a playlist its own picture</h3>
-    <p>On a playlist you made, tap the pencil and choose <strong>Choose Cover</strong> (iPhone), or
-      drop a picture on the playlist's cover or right-click it (Mac). The picture is kept on your
-      server, so all your devices show it. <strong>Use Album Covers</strong> goes back to a grid of
+    <p>On a playlist you made, tap or click the pencil and pick <strong>Choose cover</strong>. On
+      Mac, you can also drop a picture on the playlist's cover. The picture is kept on your
+      server, so all your devices show it. <strong>Use album covers</strong> goes back to a grid of
       the playlist's albums. This needs Navidrome 0.61 or later, and Paean may ask for your
       password once.</p>
+
+    <h3>Widgets, Siri and Shortcuts</h3>
+    <p>On iPhone, touch and hold the Home Screen, tap Edit, then Add Widget, and search for Paean.
+      There are two: Now playing, which also fits the Lock Screen, and Recently played.</p>
+    <p>You can ask Siri things like “Shuffle Paean” or “Play my liked songs in Paean”. The Shortcuts
+      app on iPhone and Mac has all of Paean's actions.</p>
+
+    <h3>Mini player on Mac</h3>
+    <p>Drag the song out of the player bar, or choose Mini player from the Window menu. It stays on
+      top of your other apps.</p>
 
     <h3>Refunds</h3>
     <p>Apple handles all purchases and refunds. To request a refund, go to

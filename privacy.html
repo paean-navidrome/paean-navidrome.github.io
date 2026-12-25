@@ -8,9 +8,9 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="favicon.png?v=2" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <style>
   /* One font, a few sizes, one spacing rhythm (multiples of 4). Dark like the app; a light look,
      tuned rather than inverted, for devices set to light. Gold is for links and the key line. */
@@ -168,19 +168,19 @@
 <body>
 <div class="bar">
   <div class="bar-in">
-    <span class="bar-name"><img src="icon.png" alt="">Privacy Policy</span>
+    <span class="bar-name"><img src="icon.png?v=2" alt="">Privacy Policy</span>
     <a class="bar-link" href="index.html">Support</a>
   </div>
 </div>
 <main>
   <header class="top">
-    <img src="icon.png" alt="Paean app icon">
+    <img src="icon.png?v=2" alt="Paean app icon">
     <div>
       <p class="eyebrow">Paean for Navidrome</p>
       <h1>Paean Privacy Policy</h1>
     </div>
   </header>
-  <p class="date">Last updated: December 22, 2026</p>
+  <p class="date">Last updated: December 25, 2026</p>
 
   <div class="card">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.4 7 10 4-1.6 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
@@ -210,14 +210,16 @@
       <li>Your radio stations, and a temporary recording of the station you're playing so you can go
         back in it.</li>
       <li>Artist summaries from Wikipedia.</li>
+      <li>On an iPhone, what its widgets show: the song playing, and the albums you played recently,
+        with their covers.</li>
       <li>On a Mac, up to six songs prepared for playing on a TV.</li>
     </ul>
     <p>Paean sends your sign-in details only to your own server, so the server can verify you.
       Everything else it shares is described under "Who Paean connects to".</p>
     <p>If your server doesn't use <code>https</code>, your sign-in details travel to it without
-      encryption. From version 1.0.5 on iPhone and 1.0.4 on Mac, Paean tries <code>https</code>
-      first if you leave it off the address, and asks you before signing in without it outside your
-      home network.</p>
+      encryption. Paean tries <code>https</code> first if you leave it off the address, and asks you
+      before signing in without it outside your home network. On iPhone, this needs version 1.0.5 or
+      later.</p>
     <p>A backup of your iPhone includes Paean's sign-in details, settings and lists, but not your
       downloaded music. A backup of your Mac can include everything Paean keeps.</p>
   </section>
@@ -227,10 +229,10 @@
     <ul>
       <li><strong>Your password:</strong> Sign out in Paean's Settings first. That removes your
         password from the Keychain, which keeps it even after the app is deleted.</li>
-      <li><strong>The rest of your account:</strong> From version 1.0.5 on iPhone and 1.0.4 on Mac,
-        signing out also removes the lists, pages, songs, lyrics and Wikipedia summaries Paean kept,
-        songs prepared for a TV, the last queue, the albums you played recently and your recent
-        searches. Your downloads with their lyrics, your radio stations and your settings stay until
+      <li><strong>The rest of your account:</strong> Signing out also removes the lists, pages, songs,
+        lyrics and Wikipedia summaries Paean kept, songs prepared for a TV, the last queue, the albums
+        you played recently, your recent searches and what the widgets show. On iPhone, this needs
+        version 1.0.5 or later. Your downloads with their lyrics, your radio stations and your settings stay until
         you delete the app's data.</li>
       <li><strong>iPhone:</strong> Deleting the app removes the rest of this data, including your
         downloads and settings.</li>
@@ -248,7 +250,8 @@
         and play queue there. Your server's own policies apply to that
         data.</li>
       <li><strong>Radio Browser</strong> (<a href="https://www.radio-browser.info/">radio-browser.info</a>),
-        a free public directory of radio stations, but only if you have radio stations in Paean. Paean
+        a free public directory of radio stations, but only if you add a radio station or open Radio
+        with stations in it. Paean
         sends it each station's name and stream link, usually once, to look up its details and
         logo.</li>
       <li><strong>Your radio stations.</strong> A station plays directly from its broadcaster. Its
@@ -276,6 +279,8 @@
 
   <section>
     <h2>Apple</h2>
+    <p>So that you can ask Siri for your music, Paean gives your device the names of playlists,
+      artists, albums and radio stations in your library. Apple handles what you say to Siri.</p>
     <p>Apple handles purchases and downloads under
       <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. If you've chosen
       to share analytics with app developers in your device's settings, Apple may send the
